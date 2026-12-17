@@ -29,6 +29,7 @@ No install or build step. Download `index.html` and open it in any browser.
 Everything is plain HTML, CSS and JavaScript in one file, with no dependencies.
 
 - **Spots:** edit the `L` array in the script. Each spot has a name, map position (`x`, `y`), a rating (`s`, 1–5), time weights (`w`), best times, a reason, a waiting tip, and a Google Maps search query.
+  
 - **Peak hours:** edit the `D` object. Each day type has 24 values, one per hour, from 0 to 100.
 - **Colors:** change the CSS variables at the top of the `<style>` block.
 
